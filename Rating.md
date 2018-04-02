@@ -2,6 +2,9 @@
 
 Mark your progress here.
 
+# Gaurav (@grvashu)
+* 02/04/2018: 0001(1), 0002(1), 0003(1), 0005(1), 0007(1), 0010(1), 0014(1), 0027(2)
+
 # Vineeta (@vineetarath)
 * 02/04/2018: 0001(1Pt)
 
