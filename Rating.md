@@ -3,7 +3,7 @@
 Mark your progress here.
 
 @vineetarath
-* 02/04/2018: 0001
+* 02/04/2018: 0001(1Pt)
 
 @apoorva
 * 02/04/2018: 
