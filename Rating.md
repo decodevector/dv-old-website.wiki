@@ -2,19 +2,20 @@
 
 Mark your progress here.
 
-@vineetarath
+# Vineeta (@vineetarath)
 * 02/04/2018: 0001(1Pt)
 
-@apoorva
+# Apoorva (@apoorva)
 * 02/04/2018: 0030(5pt)
 
-@simran
+# Simran (@simran)
 * 02/04/2018: 
 
-@pranjal
+# Pranjal (@pranjal)
 * 02/04/2018: 
 
-@svojas
+# Svojas (@svojas)
 * 02/04/2018:
 
-@renuka
+# Renuka (@renuka)
+* 02/04/2018:
