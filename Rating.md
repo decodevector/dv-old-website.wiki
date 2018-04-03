@@ -15,7 +15,7 @@ Mark your progress here.
 * 02/04/2018: 
 
 # Pranjal (@pranjal)
-* 02/04/2018: 
+* 02/04/2018: 0001(1pt), 0005(1pt)
 
 # Svojas (@svojas)
 * 02/04/2018:
