@@ -9,7 +9,7 @@ Mark your progress here.
 * 02/04/2018: 0001(1Pt)
 
 # Apoorva (@apoorva)
-* 02/04/2018: 0030(5pt)
+* 02/04/2018: 0030(5pt), 0018(1pt)
 
 # Simran (@simran)
 * 02/04/2018: 
