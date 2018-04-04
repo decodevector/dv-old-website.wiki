@@ -2,19 +2,20 @@
 
 Mark your progress here.
 
-# Gaurav (@grvashu)
+# Gaurav (@grvashu) S=1, T=2, L=0, P=8, Rating = 14
 * 02/04/2018: 0001(1), 0002(1), 0003(1), 0005(1), 0007(1), 0010(1), 0014(1), 0027(2)
 
-# Vineeta (@vineetarath)
+# Vineeta (@vineetarath) S=1, T=2, L=0, P=1, Rating = 6
 * 02/04/2018: 0001(1Pt)
 
-# Apoorva (@apoorva)
-* 02/04/2018: 0030(5pt), 0018(1pt)
+# Apoorva (@apoorva) S=1, T=2, L=0, P=6, Rating = 13
+* 02/04/2018: 0030(5pt)
+* 03/04/2018: 0018(1pt)
 
-# Simran (@simran)
+# Simran (@simran) S=1, T=2, L=0, P=8, Rating = 13
 * 03/04/2018: 0001(1), 0002(1), 0003(1), 0004(1), 0005(1), 0006(1), 0007(1), 0008(1)
 
-# Pranjal (@pranjal)
+# Pranjal (@pranjal) S=2, T=2, L=0, P=3, Rating = 10
 * 02/04/2018: 0001(1pt), 0005(1pt)
 * 03/04/2018: 0012 (1pt)
 
