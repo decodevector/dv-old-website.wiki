@@ -1,4 +1,4 @@
-Users
+Members
 * [[Apoorva]]
 * [[Simran]]
 * [[Vineeta]]
