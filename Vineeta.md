@@ -15,7 +15,8 @@
 | 12/04/2018 | 2   | 2   | 0 | 1    | 2   | 9      | 1:`0002` |
 | 11/04/2018 | 1   | 1   | 0 | 1    | 1   | 7      | 1:`0001` |
 
-Date of restart of Rating System: 13/04/2018
+Date of restart of Rating System: 11/04/2018 
+(Was discussed as 13th, but had started working anyway by then :) ) 
 #### Note
 
 5 + 2D − [T/(L+1)] + S
