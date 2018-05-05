@@ -3,4 +3,3 @@ Member Pages
 * [[Simran]]
 * [[Vineeta]]
 * [[Pranjal]]
-* [[Gaurav]]
