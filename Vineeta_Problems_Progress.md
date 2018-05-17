@@ -62,8 +62,8 @@ Pset, 2-Point • Python
 2-Point • Python
 0056: High/Low Number Guessing Game
 
-| Problem                                | Points  |  Concept/s involved |
-| ---------------------------------      | --------|  ------------------ |
+| Problem                                  | Points  |  Concept/s involved |
+| ---------------------------------        | --------|  ------------------ |
 
 | 0048: Summation of Primes                   |    1    |  Python, Primes  |
 | 0048: Summation of Primes                   |    1    |  Python, Primes  |
