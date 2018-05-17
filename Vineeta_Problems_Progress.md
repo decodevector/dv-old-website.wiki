@@ -53,21 +53,11 @@ Pset, 2-Point • Python
 1-Point • Python
 0059: Dumb Monkey
 
-3-Point • Python
-0058: Next Date
-
-1-Point • Python
-0057: Consecutive Numbers
-
-2-Point • Python
-0056: High/Low Number Guessing Game
-
-| Problem                                  | Points  |  Concept/s involved |
-| ---------------------------------        | --------|  ------------------ |
-
-| 0048: Summation of Primes                   |    1    |  Python, Primes  |
-| 0048: Summation of Primes                   |    1    |  Python, Primes  |
-| 0048: Summation of Primes                   |    1    |  Python, Primes  |
+| Problem                                     | Points  |  Concept/s involved |
+| ---------------------------------           | --------|  ------------------ |
+| 0058: Next Date                             |    3    |  Python          |
+| 0057: Consecutive Numbers                   |    1    |  Python          |
+| 0056: High/Low Number Guessing Game         |    2    |  Python          |
 | 0055: Ascending or Descending               |    1    |  Python          |
 | 0054: Least Difference                      |    1    |  Python          |
 | 0053: Cross and Naught                      |    5    |  Python          |
@@ -76,9 +66,9 @@ Pset, 2-Point • Python
 | 0050: Highly Divisible Triangle Number      |    1    |  Python          |
 | 0049: Largest Product in a Grid             |    1    |  Python, Combinatorial-Optimization |
 | 0048: Summation of Primes                   |    1    |  Python, Primes  |
-| 00047: Special Pythagorean Triplet          |    1    |  Python, Pythagoras-Theorem       |
-| 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization    |
-| 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs       |
+| 00047: Special Pythagorean Triplet          |    1    |  Python, Pythagoras-Theorem |
+| 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization |
+| 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs |
 | 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
 | 0043: Linear Search                         |    1    |  Python, Searching  |
 | 0042: Set Operations                        |    2    |  Python, Sets       |
@@ -91,7 +81,7 @@ Pset, 2-Point • Python
 | 0035: Curtains                              |    1    |  Python             |
 | 0034: Is divisible?                         |    0    |  Python             |
 | 0033: Star Pattern                          |    0    |  Python             |
-| 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization             |
+| 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
 | 0030: Multiplying arbitrary long numbers    |    5    |  Python             |
 | 0029: Basic Transformation                  |    1    |  Python             |
