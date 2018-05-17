@@ -39,22 +39,20 @@ Pset, 2-Point • Python
 0064: Number Letter Counts
 
 2-Point • Python
-0063: Power Digit Sum
 
-2-Point • Python
-0062: Lattice Paths
-
-1-Point • Python
-0061: Repeated Numbers
-
-1-Point • Python
-0060: Population
-
-1-Point • Python
-0059: Dumb Monkey
 
 | Problem                                     | Points  |  Concept/s involved |
 | ---------------------------------           | --------|  ------------------ |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0063: Power Digit Sum                       |    2    |  Python          |
+| 0062: Lattice Paths                         |    2    |  Python          |
+| 0061: Repeated Numbers                      |    1    |  Python          |
+| 0060: Population                            |    1    |  Python          |
+| 0059: Dumb Monkey                           |    1    |  Python          |
 | 0058: Next Date                             |    3    |  Python          |
 | 0057: Consecutive Numbers                   |    1    |  Python          |
 | 0056: High/Low Number Guessing Game         |    2    |  Python          |
