@@ -138,50 +138,30 @@ Pset, 2-Point • Python
 0031: Bubble Sort
 
 5-Point • Python
-0030: Multiplying arbitrary long numbers
 
-1-Point
-0029: Basic Transformation
 
-1-Point
-0028: Queens
-
-2-Point
-0027: 8 Queens Puzzle
-
-1-Point • Python
-0026: Uniform acceleration
-
-1-Point • Python
-0025: Sigma Function
-
-1-Point • Python
-0024: 10001st Prime
-
-1-Point • Python
-0023: Sum Square Difference
-
-1-Point • Python
-0022: Largest Prime Factor
-
-1-Point • Python
-0021: Largest Palindrome Product
-
-1-Point • Python
-0020: Multiples of 3 and 5
-
-1-Point • Python
-0019: Adding Fractions
 
 | Problem                                | Points  |  Concept/s involved |
 | ---------------------------------      | --------|  ------------------ |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
-| 0018: Even Fibonacci Numbers           |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0030: Multiplying arbitrary long numbers    |    1    |  Python             |
+| 0029: Basic Transformation             |    1    |  Python             |
+| 0028: Queens                           |    1    |  Python             |
+| 0027: 8 Queens Puzzle                  |    2    |  Python             |
+| 0026: Uniform acceleration             |    1    |  Python             |
+| 0025: Sigma Function                   |    1    |  Python             |
+| 0024: 10001st Prime                    |    1    |  Python             |
+| 0023: Sum Square Difference            |    1    |  Python             |
+| 0022: Largest Prime Factor             |    1    |  Python             |
+| 0021: Largest Palindrome Product       |    1    |  Python             |
+| 0020: Multiples of 3 and 5             |    1    |  Python             |
+| 0019: Adding Fractions                 |    1    |  Python             |
 | 0018: Even Fibonacci Numbers           |    1    |  Python             |
 | 0017: Smallest Multiple                |    1    |  Python             |
 | 0016: Pascal's Triangle                |    1    |  Python             |
