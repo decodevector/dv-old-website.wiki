@@ -62,51 +62,26 @@ Pset, 2-Point • Python
 2-Point • Python
 0056: High/Low Number Guessing Game
 
-1-Point • Python
-0055: Ascending or Descending
-
-1-Point • Python
-0054: Least Difference
-
-5-Point • Python
-0053: Cross and Naught
-
-5-Point • Python, Collatz-Conjecture
-0052: Longest Collatz Sequence
-
-1-Point • Python
-0051: Large Sum
-
-1-Point • Python
-0050: Highly Divisible Triangle Number
-
-1-Point • Python, Combinatorial-Optimization
-0049: Largest Product in a Grid
-
-1-Point • Python, Primes
-0048: Summation of Primes
-
-1-Point • Python, Pythagoras-Theorem
-0047: Special Pythagorean Triplet
-
-1-Point • Python, Combinatorial-Optimization
-0046: Largest product in a series
-
-5-Point • Python, Combinatorial-Optimization, Graphs
-0045: Travelling Salesman Problem
-
-3-Point • Python, Graphs
-0044: Hamiltonion Circuits
-
-1-Point • Python, Searching
-0043: Linear Search
-
-2-Point • Python, Sets
-0042: Set Operations
-
 | Problem                                | Points  |  Concept/s involved |
 | ---------------------------------      | --------|  ------------------ |
-| 0037: Number Word                           |    1    |  Python             |
+
+| 0048: Summation of Primes                   |    1    |  Python, Primes  |
+| 0048: Summation of Primes                   |    1    |  Python, Primes  |
+| 0048: Summation of Primes                   |    1    |  Python, Primes  |
+| 0055: Ascending or Descending               |    1    |  Python          |
+| 0054: Least Difference                      |    1    |  Python          |
+| 0053: Cross and Naught                      |    5    |  Python          |
+| 0052: Longest Collatz Sequence              |    5    |  Python, Collatz-Conjecture  |
+| 0051: Large Sum                             |    1    |  Python          |
+| 0050: Highly Divisible Triangle Number      |    1    |  Python          |
+| 0049: Largest Product in a Grid             |    1    |  Python, Combinatorial-Optimization |
+| 0048: Summation of Primes                   |    1    |  Python, Primes  |
+| 00047: Special Pythagorean Triplet          |    1    |  Python, Pythagoras-Theorem       |
+| 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization    |
+| 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs       |
+| 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
+| 0043: Linear Search                         |    1    |  Python, Searching  |
+| 0042: Set Operations                        |    2    |  Python, Sets       |
 | 0041: Temperature Conversion                |    0    |  Python, Physics    |
 | 0040: Calculator                            |    0    |  Python, Arithmetic |
 | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
