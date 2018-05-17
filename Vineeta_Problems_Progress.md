@@ -1,53 +1,16 @@
-List of Problems solved
-
-#### Cumulative Stats
-| Problem              | Concept/s involved |
-| --------------       | ------------------ |
-| 0002: Moving Ball    |                    | 
-| 0002: Moving Ball    |                    |
-| 0004: Standard Projectile motion    |                    |
-| 0003: Circular Motion     |                    |
-| 0002: 1-Bit Half Adder    |                    |
-| 0001: Moving Ball         |                    |
-
-
-1-Point • p5.js
-0072: Turtle
-
-3-Point • Python
-0071: 1000 digit Fibonacci Number
-
-3-Point • Python
-0070: Lexicographic Permutations
-
-3-Point • Python
-0069: Non Abundant Sums
-
-3-Point • Python
-0068: Names Scores
-
-2-Point • Python
-0067: Amicable Numbers
-
-2-Point • Python
-0066: Factorial Digit Sum
-
-Pset, 2-Point • Python
-0065: Counting Sundays
-
-Pset, 2-Point • Python
-0064: Number Letter Counts
-
-2-Point • Python
-
+#### List of Problems solved
 
 | Problem                                     | Points  |  Concept/s involved |
 | ---------------------------------           | --------|  ------------------ |
-| 0062: Lattice Paths                         |    2    |  Python          |
-| 0062: Lattice Paths                         |    2    |  Python          |
-| 0062: Lattice Paths                         |    2    |  Python          |
-| 0062: Lattice Paths                         |    2    |  Python          |
-| 0062: Lattice Paths                         |    2    |  Python          |
+| 0072: Turtle                                |    1    |  p5.js           |
+| 0071: 1000 digit Fibonacci Number           |    3    |  Python          |
+| 0070: Lexicographic Permutations            |    3    |  Python          |
+| 0069: Non Abundant Sums                     |    3    |  Python          |
+| 0068: Names Scores                          |    3    |  Python          |
+| 0067: Amicable Numbers                      |    2    |  Python          |
+| 0066: Factorial Digit Sum                   |    2    |  Python          |
+| 0065: Counting Sundays                      |    2    |  Python          |
+| 0064: Number Letter Counts                  |    2    |  Python          |
 | 0063: Power Digit Sum                       |    2    |  Python          |
 | 0062: Lattice Paths                         |    2    |  Python          |
 | 0061: Repeated Numbers                      |    1    |  Python          |
