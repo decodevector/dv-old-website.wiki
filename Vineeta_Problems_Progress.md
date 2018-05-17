@@ -65,7 +65,7 @@
 | 0012: Functions                             |    1    |                     | 
 | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
 | 0010: Sine Wave                             |    1    |  p5.js              | 
-| 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  | PENDING
+| 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  | PENDING |
 | 0008: Caroll's Puzzles                      |    1    |  Propositional-Logic  | 
 | 0007: Elliptical Orbit                      |    1    |  Kinematics, p5.js  | 
 | 0006: 1-Bit Half Subtractor                 |    1    |  Logic-Gates        | 
