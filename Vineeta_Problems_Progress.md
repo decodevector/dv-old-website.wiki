@@ -64,13 +64,13 @@
 | -----  | 0013: 4-Bit Full Adder                      |    1    |  Logic-Gates        | 
 | -----  | 0012: Functions                             |    1    |                     | 
 | -----  | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
-| DONE :)| 0010: Sine Wave                             |    1    |  p5.js              | 
-| -----  | 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  |
-| DONE :)| 0008: Caroll's Puzzles                      |    1    |  Propositional-Logic  | 
-| DONE :)| 0007: Elliptical Orbit                      |    1    |  Kinematics, p5.js  | 
-| DONE :)| 0006: 1-Bit Half Subtractor                 |    1    |  Logic-Gates        | 
-| DONE :)| 0005: Crossing Balls                        |    1    |  Kinematics, p5.js  | 
-| DONE :)| 0004: Standard Projectile motion            |    1    |  Physics, Kinematics, p5.js  |       
-| DONE :)| 0003: Circular Motion                       |    1    |  Physics, Kinematics, p5.js  |
-| DONE :)| 0002: 1-Bit Half Adder                      |    1    |  Logic-Gates        |  
-| DONE :)| 0001: Moving Ball                           |    1    |  p5.js              |
+| DONE :)  | 0010: Sine Wave                             |    1    |  p5.js              | 
+| -----    | 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  |
+| DONE :)  | 0008: Caroll's Puzzles                      |    1    |  Propositional-Logic  | 
+| DONE :)  | 0007: Elliptical Orbit                      |    1    |  Kinematics, p5.js  | 
+| DONE :)  | 0006: 1-Bit Half Subtractor                 |    1    |  Logic-Gates        | 
+| DONE :)  | 0005: Crossing Balls                        |    1    |  Kinematics, p5.js  | 
+| DONE :)  | 0004: Standard Projectile motion            |    1    |  Physics, Kinematics, p5.js  |       
+| DONE :)  | 0003: Circular Motion                       |    1    |  Physics, Kinematics, p5.js  |
+| DONE :)  | 0002: 1-Bit Half Adder                      |    1    |  Logic-Gates        |  
+| DONE :)  | 0001: Moving Ball                           |    1    |  p5.js              |
