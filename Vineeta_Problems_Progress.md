@@ -48,7 +48,7 @@
 | -----    | 0029: Basic Transformation                  |    1    |  Python             |
 | DONE :)  | 0028: Queens                                |    1    |  Python             |
 | DONE :)  | 0027: 8 Queens Puzzle                       |    2    |  Python             |
-| -----    | 0026: Uniform acceleration                  |    1    |  Python             |
+| Incomplete | 0026: Uniform acceleration                  |    1    |  Python             |
 | -----    | 0025: Sigma Function                        |    1    |  Python             |
 | -----    | 0024: 10001st Prime                         |    1    |  Python             |
 | -----    | 0023: Sum Square Difference                 |    1    |  Python             |
@@ -62,8 +62,8 @@
 | -----    | 0015: Simple Harmonic Motion                |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0014: Factorial                             |    1    |  p5.js              | 
 | -----    | 0013: 4-Bit Full Adder                      |    1    |  Logic-Gates        | 
-| -----    | 0012: Functions                             |    1    |                     | 
-| -----    | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
+| Incomplete | 0012: Functions                             |    1    |                     | 
+| Incomplete | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
 | DONE :)  | 0010: Sine Wave                             |    1    |  p5.js              | 
 | -----    | 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0008: Caroll's Puzzles                      |    1    |  Propositional-Logic  | 
