@@ -45,7 +45,7 @@
 | -----    | 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | -----    | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
 | -----    | 0030: Multiplying arbitrary long numbers    |    5    |  Python             |
-| -----    | 0029: Basic Transformation                  |    1    |  Python             |
+| DONE :)  | 0029: Basic Transformation                  |    1    |  Python             |
 | DONE :)  | 0028: Queens                                |    1    |  Python             |
 | DONE :)  | 0027: 8 Queens Puzzle                       |    2    |  Python             |
 | Incomplete | 0026: Uniform acceleration                  |    1    |  Python             |
