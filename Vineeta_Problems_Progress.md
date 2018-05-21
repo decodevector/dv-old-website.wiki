@@ -27,7 +27,7 @@
 | -----    | 0050: Highly Divisible Triangle Number      |    1    |  Python          |
 | -----    | 0049: Largest Product in a Grid             |    1    |  Python, Combinatorial-Optimization |
 | -----    | 0048: Summation of Primes                   |    1    |  Python, Primes  |
-| -----    | 00047: Special Pythagorean Triplet          |    1    |  Python, Pythagoras-Theorem |
+| -----    | 0047: Special Pythagorean Triplet          |    1    |  Python, Pythagoras-Theorem |
 | -----    | 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization |
 | -----    | 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs|
 | -----    | 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
