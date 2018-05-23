@@ -62,7 +62,7 @@
 | -----    | 0015: Simple Harmonic Motion                |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0014: Factorial                             |    1    |  p5.js              | 
 | -----    | 0013: 4-Bit Full Adder                      |    1    |  Logic-Gates        | 
-| Incomplete | 0012: Functions                             |    1    |                     | 
+| DONE :)  | 0012: Functions                             |    1    |                     | 
 | Incomplete | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
 | DONE :)  | 0010: Sine Wave                             |    1    |  p5.js              | 
 | -----    | 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  |
