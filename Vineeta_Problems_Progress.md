@@ -33,14 +33,14 @@
 | -----    | 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
 | -----    | 0043: Linear Search                         |    1    |  Python, Searching  |
 | -----    | 0042: Set Operations                        |    2    |  Python, Sets       |
-| -----    | 0041: Temperature Conversion                |    0    |  Python, Physics    |
-| -----    | 0040: Calculator                            |    0    |  Python, Arithmetic |
+| DONE :)  | 0041: Temperature Conversion                |    0    |  Python, Physics    |
+| Incomplete | 0040: Calculator                            |    0    |  Python, Arithmetic |
 | -----    | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
 | DONE :)  | 0038: Solar System                          |    1    |  p5.js, Simulation  |
 | -----    | 0037: Number Word                           |    4    |  Python             |
 | -----    | 0036: Smallest Pair                         |    2    |  Python, Sorting    |
 | -----    | 0035: Curtains                              |    1    |  Python             |
-| -----    | 0034: Is divisible?                         |    0    |  Python             |
+| Incomplete | 0034: Is divisible?                         |    0    |  Python             |
 | -----    | 0033: Star Pattern                          |    0    |  Python             |
 | -----    | 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | -----    | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
@@ -54,7 +54,7 @@
 | -----    | 0023: Sum Square Difference                 |    1    |  Python             |
 | -----    | 0022: Largest Prime Factor                  |    1    |  Python             |
 | -----    | 0021: Largest Palindrome Product            |    1    |  Python             |
-| -----    | 0020: Multiples of 3 and 5                  |    1    |  Python             |
+| Incomplete | 0020: Multiples of 3 and 5                  |    1    |  Python             |
 | -----    | 0019: Adding Fractions                      |    1    |  Python             |
 | -----    | 0018: Even Fibonacci Numbers                |    1    |  Python             |
 | -----    | 0017: Smallest Multiple                     |    1    |  Python             |
