@@ -34,7 +34,7 @@
 | -----    | 0043: Linear Search                         |    1    |  Python, Searching  |
 | -----    | 0042: Set Operations                        |    2    |  Python, Sets       |
 | DONE :)  | 0041: Temperature Conversion                |    0    |  Python, Physics    |
-| Incomplete | 0040: Calculator                            |    0    |  Python, Arithmetic |
+| DONE :)  | 0040: Calculator                            |    0    |  Python, Arithmetic |
 | -----    | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
 | DONE :)  | 0038: Solar System                          |    1    |  p5.js, Simulation  |
 | -----    | 0037: Number Word                           |    4    |  Python             |
