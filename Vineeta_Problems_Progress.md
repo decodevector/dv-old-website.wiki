@@ -54,7 +54,7 @@
 | -----    | 0023: Sum Square Difference                 |    1    |  Python             |
 | -----    | 0022: Largest Prime Factor                  |    1    |  Python             |
 | -----    | 0021: Largest Palindrome Product            |    1    |  Python             |
-| Incomplete | 0020: Multiples of 3 and 5                  |    1    |  Python             |
+| DONE :)  | 0020: Multiples of 3 and 5                  |    1    |  Python             |
 | -----    | 0019: Adding Fractions                      |    1    |  Python             |
 | -----    | 0018: Even Fibonacci Numbers                |    1    |  Python             |
 | -----    | 0017: Smallest Multiple                     |    1    |  Python             |
