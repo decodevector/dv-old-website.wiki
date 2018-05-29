@@ -40,7 +40,7 @@
 | -----    | 0037: Number Word                           |    4    |  Python             |
 | -----    | 0036: Smallest Pair                         |    2    |  Python, Sorting    |
 | -----    | 0035: Curtains                              |    1    |  Python             |
-| Incomplete | 0034: Is divisible?                         |    0    |  Python             |
+| DONE :)  | 0034: Is divisible?                         |    0    |  Python             |
 | -----    | 0033: Star Pattern                          |    0    |  Python             |
 | -----    | 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | -----    | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
