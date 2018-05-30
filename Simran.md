@@ -1,3 +1,4 @@
+https://docs.google.com/spreadsheets/d/15neEVGo1elnsaBJln4bdzhW_MWrcMmk6hW6ovvIN0qM/edit#gid=0
 #### Cumulative 
 
 | Date       | D   | T   | L | P    | S   | Rating | Problems solved |
