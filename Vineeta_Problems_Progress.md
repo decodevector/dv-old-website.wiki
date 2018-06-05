@@ -18,7 +18,7 @@
 | -----    | 0059: Dumb Monkey                           |    1    |  Python          |
 | -----    | 0058: Next Date                             |    3    |  Python          |
 | -----    | 0057: Consecutive Numbers                   |    1    |  Python          |
-| -----    | 0056: High/Low Number Guessing Game         |    2    |  Python          |
+| DONE :)  | 0056: High/Low Number Guessing Game         |    2    |  Python          |
 | -----    | 0055: Ascending or Descending               |    1    |  Python          |
 | -----    | 0054: Least Difference                      |    1    |  Python          |
 | -----    | 0053: Cross and Naught                      |    5    |  Python          |
