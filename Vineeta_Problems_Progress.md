@@ -57,7 +57,7 @@
 | DONE :)  | 0020: Multiples of 3 and 5                  |    1    |  Python             |
 | -----    | 0019: Adding Fractions                      |    1    |  Python             |
 | -----    | 0018: Even Fibonacci Numbers                |    1    |  Python             |
-| -----    | 0017: Smallest Multiple                     |    1    |  Python             |
+| Incomplete | 0017: Smallest Multiple                     |    1    |  Python             |
 | -----    | 0016: Pascal's Triangle                     |    1    |  Python             |
 | -----    | 0015: Simple Harmonic Motion                |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0014: Factorial                             |    1    |  p5.js              | 
