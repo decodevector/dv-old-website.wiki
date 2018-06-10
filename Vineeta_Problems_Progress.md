@@ -55,7 +55,7 @@
 | -----    | 0022: Largest Prime Factor                  |    1    |  Python             |
 | -----    | 0021: Largest Palindrome Product            |    1    |  Python             |
 | DONE :)  | 0020: Multiples of 3 and 5                  |    1    |  Python             |
-| -----    | 0019: Adding Fractions                      |    1    |  Python             |
+| DONE :)  | 0019: Adding Fractions                      |    1    |  Python             |
 | -----    | 0018: Even Fibonacci Numbers                |    1    |  Python             |
 | Incomplete_attempted on 3 days | 0017: Smallest Multiple                     |    1    |  Python             |
 | -----    | 0016: Pascal's Triangle                     |    1    |  Python             |
