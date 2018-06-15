@@ -15,7 +15,7 @@
 | -----    | 0062: Lattice Paths                         |    2    |  Python          |
 | -----    | 0061: Repeated Numbers                      |    1    |  Python          |
 | -----    | 0060: Population                            |    1    |  Python          |
-| -----    | 0059: Dumb Monkey                           |    1    |  Python          |
+| DONE :)  | 0059: Dumb Monkey                           |    1    |  Python          |
 | -----    | 0058: Next Date                             |    3    |  Python          |
 | -----    | 0057: Consecutive Numbers                   |    1    |  Python          |
 | DONE :)  | 0056: High/Low Number Guessing Game         |    2    |  Python          |
