@@ -51,7 +51,7 @@
 | Incomplete | 0026: Uniform acceleration                  |    1    |  Python             |
 | -----    | 0025: Sigma Function                        |    1    |  Python             |
 | -----    | 0024: 10001st Prime                         |    1    |  Python             |
-| Incomplete_attempted on 3 days   | 0023: Sum Square Difference                 |    1    |  Python             |
+| DONE :)_OnDay4Attempt   | 0023: Sum Square Difference                 |    1    |  Python             |
 | -----    | 0022: Largest Prime Factor                  |    1    |  Python             |
 | -----    | 0021: Largest Palindrome Product            |    1    |  Python             |
 | DONE :)  | 0020: Multiples of 3 and 5                  |    1    |  Python             |
