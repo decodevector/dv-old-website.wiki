@@ -1,7 +1,7 @@
 #### List of Problems (Solved & PENDING)
 
-| Status & Attempts | Problem                                     | Points  |  Concept/s involved |
-| -----             | ----------------------------                | --------|  ------------------ |
+| Status & Attempts | Problem                                  | Points  |  Concept/s involved |
+| -----             | ----------------------------             | --------|  ------------------ |
 | -----    | 0072: Turtle                                |    1    |  p5.js           |
 | -----    | 0071: 1000 digit Fibonacci Number           |    3    |  Python          |
 | -----    | 0070: Lexicographic Permutations            |    3    |  Python          |
@@ -29,7 +29,7 @@
 | -----    | 0048: Summation of Primes                   |    1    |  Python, Primes  |
 | -----    | 0047: Special Pythagorean Triplet          | 2 (prev 1)    |  Python, Pythagoras-Theorem |
 | -----    | 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization |
-| -----    | 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs|
+| -----    | 0045: Travelling Salesman Problem          |    5    |  Python, Combinatorial-Optimization, Graphs|
 | -----    | 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
 | -----    | 0043: Linear Search                         |    1    |  Python, Searching  |
 | -----    | 0042: Set Operations                        |    2    |  Python, Sets       |
@@ -48,22 +48,22 @@
 | DONE :)  | 0029: Basic Transformation                  |    1    |  Python             |
 | DONE :)  | 0028: Queens                                |    1    |  Python             |
 | DONE :)  | 0027: 8 Queens Puzzle                       |    2    |  Python             |
-| Incomplete | 0026: Uniform acceleration                  |    1    |  Python             |
+| Incomplete | 0026: Uniform acceleration                |    1    |  Python             |
 | -----    | 0025: Sigma Function                        |    1    |  Python             |
 | -----    | 0024: 10001st Prime                         |  2 (prev 1)    |  Python             |
-| DONE :)_OnDay4Attempt   | 0023: Sum Square Difference                 |    2(earlier 1)    |  Python             |
+| DONE :)_OnDay4Attempt   | 0023: Sum Square Difference  |   2 (prev 1)    |  Python             |
 | -----    | 0022: Largest Prime Factor                  |   2 (prev 1)     |  Python             |
 | -----    | 0021: Largest Palindrome Product            |   2 (prev 1)     |  Python             |
 | DONE :)  | 0020: Multiples of 3 and 5                  |    1    |  Python             |
 | DONE :)  | 0019: Adding Fractions                      |    1    |  Python             |
 | -----    | 0018: Even Fibonacci Numbers                |   2 (prev 1)    |  Python             |
-| Incomplete_attempted on 3 days | 0017: Smallest Multiple                     |    2(earlier 1)   |  Python             |
+| Incomplete_attempted on 3 days | 0017: Smallest Multiple |    2 (prev 1)   |  Python             |
 | -----    | 0016: Pascal's Triangle                     |    1    |  Python             |
 | -----    | 0015: Simple Harmonic Motion                |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0014: Factorial                             |    1    |  p5.js              | 
 | -----    | 0013: 4-Bit Full Adder                      |    1    |  Logic-Gates        | 
 | DONE :)  | 0012: Functions                             |    1    |                     | 
-| Incomplete | 0011: 1-Bit Full Adder                      |    1    |  Logic-Gates        | 
+| Incomplete | 0011: 1-Bit Full Adder                    |    1    |  Logic-Gates        | 
 | DONE :)  | 0010: Sine Wave                             |    1    |  p5.js              | 
 | -----    | 0009: Simulating Projectile Motion          |    1    |  Kinematics, p5.js  |
 | DONE :)  | 0008: Caroll's Puzzles                      |    1    |  Propositional-Logic  | 
