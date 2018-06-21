@@ -57,8 +57,8 @@
 | 👍      | 0020: Multiples of 3 and 5                  |    1    |  Python             |
 | 💢      | 0019: Adding Fractions                      |    1    |  Python             |
 | 💢      | 0018: Even Fibonacci Numbers                |    1    |  Python             |
-| 👍      | 0017: Smallest Multiple                     |    1    |  Python             |
-| 👍      | 0016: Pascal's Triangle                     |    1    |  Python             |
+| 👍      | 0017: Smallest Multiple                     |    1 (has become 2)   |  Python             |
+| 👍      | 0016: Pascal's Triangle                     |    1 (has become 3)   |  Python             |
 | 👍      | 0015: Simple Harmonic Motion                |    1    |  Kinematics, p5.js  |
 | 👍      | 0014: Factorial                             |    1    |  p5.js              | 
 | 👍      | 0013: 4-Bit Full Adder                      |    1    |  Logic-Gates        | 
