@@ -17,9 +17,9 @@
 | -----    | 0060: Population                            |    1    |  Python          |
 | -----    | 0059: Dumb Monkey                           |    1    |  Python          |
 | -----    | 0058: Next Date                             |    3    |  Python          |
-| -----    | 0057: Consecutive Numbers                   |    1    |  Python          |
+| 👍      | 0057: Consecutive Numbers                   |    1    |  Python          |
 | -----    | 0056: High/Low Number Guessing Game         |    2    |  Python          |
-| -----    | 0055: Ascending or Descending               |    1    |  Python          |
+| 👍      | 0055: Ascending or Descending               |    1    |  Python          |
 | -----    | 0054: Least Difference                      |    1    |  Python          |
 | -----    | 0053: Cross and Naught                      |    5    |  Python          |
 | -----    | 0052: Longest Collatz Sequence              |    5    |  Python, Collatz-Conjecture  |
@@ -31,17 +31,17 @@
 | -----    | 0046: Largest product in a series           |    1    |  Python, Combinatorial-Optimization |
 | -----    | 0045: Travelling Salesman Problem           |    5    |  Python, Combinatorial-Optimization, Graphs|
 | -----    | 0044: Hamiltonion Circuits                  |    3    |  Python, Graphs     |
-| -----    | 0043: Linear Search                         |    1    |  Python, Searching  |
+| 👍      | 0043: Linear Search                         |    1    |  Python, Searching  |
 | -----    | 0042: Set Operations                        |    2    |  Python, Sets       |
-| -----    | 0041: Temperature Conversion                |    0    |  Python, Physics    |
+| 👍      | 0041: Temperature Conversion                |    0    |  Python, Physics    |
 | -----    | 0040: Calculator                            |    0    |  Python, Arithmetic |
-| -----    | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
-| -----    | 0038: Solar System                          |    1    |  p5.js, Simulation  |
+| 👍      | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
+| 👍      | 0038: Solar System                          |    1    |  p5.js, Simulation  |
 | -----    | 0037: Number Word                           |    4    |  Python             |
 | -----    | 0036: Smallest Pair                         |    2    |  Python, Sorting    |
 | -----    | 0035: Curtains                              |    1    |  Python             |
-| -----    | 0034: Is divisible?                         |    0    |  Python             |
-| -----    | 0033: Star Pattern                          |    0    |  Python             |
+| 👍      | 0034: Is divisible?                         |    0    |  Python             |
+| 👍      | 0033: Star Pattern                          |    0    |  Python             |
 | -----    | 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | -----    | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
 | -----    | 0030: Multiplying arbitrary long numbers    |    5    |  Python             |
