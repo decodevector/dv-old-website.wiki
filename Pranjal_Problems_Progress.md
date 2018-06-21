@@ -45,9 +45,9 @@
 | -----    | 0032: 0/1 Knapsack                          |    5    |  Python, Combinatorial-Optimization  |
 | -----    | 0031: Bubble Sort                           |    3    |  Python, Sorting    |
 | -----    | 0030: Multiplying arbitrary long numbers    |    5    |  Python             |
-| -----    | 0029: Basic Transformation                  |    1    |  Python             |
-| -----    | 0028: Queens                                |    1    |  Python             |
-| -----    | 0027: 8 Queens Puzzle                       |    2    |  Python             |
+| 👍      | 0029: Basic Transformation                  |    1    |  Python             |
+| 👍      | 0028: Queens                                |    1    |  Python             |
+| 👍      | 0027: 8 Queens Puzzle                       |    2    |  Python             |
 | -----    | 0026: Uniform acceleration                  |    1    |  Python             |
 | -----    | 0025: Sigma Function                        |    1    |  Python             |
 | -----    | 0024: 10001st Prime                         |    1    |  Python             |
@@ -70,7 +70,7 @@
 | 👍      | 0007: Elliptical Orbit                      |    1    |  Kinematics, p5.js  | 
 | 👍      | 0006: 1-Bit Half Subtractor                 |    1    |  Logic-Gates        | 
 | 👍      | 0005: Crossing Balls                        |    1    |  Kinematics, p5.js  | 
-| 💢      | 0004: Standard Projectile motion            |    1    |  Physics, Kinematics, p5.js  |       
+| 👍      | 0004: Standard Projectile motion            |    1    |  Physics, Kinematics, p5.js  |       
 | 👍      | 0003: Circular Motion                       |    1    |  Physics, Kinematics, p5.js  |
 | 👍      | 0002: 1-Bit Half Adder                      |    1    |  Logic-Gates        |  
 | 👍      | 0001: Moving Ball                           |    1    |  p5.js              |
