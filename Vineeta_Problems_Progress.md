@@ -2,7 +2,8 @@
 
 | Status & Attempts | Problem                                  | Points  |  Concept/s involved |
 | -----             | ----------------------------             | --------|  ------------------ |
-| -----    | 0072: Turtle                                |    1    |  p5.js           |
+| DONE :)  | 0083: Pythagorean Triplet 2                 |    1         |  Python          |
+| -----    | 0072: Turtle                                |    1         |  p5.js           |
 | -----    | 0071: 1000 digit Fibonacci Number           | 5 (prev 3)   |  Python          |
 | -----    | 0070: Lexicographic Permutations            | 5 (prev 3)   |  Python          |
 | -----    | 0069: Non Abundant Sums                     | 5 (prev 3)   |  Python          |
