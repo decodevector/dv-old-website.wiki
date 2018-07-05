@@ -2,6 +2,7 @@
 
 | Status | Problem                                     | Points  |  Concept/s involved |
 | -----    | ----------------------------                | --------|  ------------------ |
+
 | -----    | 0072: Turtle                                |    1    |  p5.js           |
 | -----    | 0071: 1000 digit Fibonacci Number           |    3    |  Python          |
 | -----    | 0070: Lexicographic Permutations            |    3    |  Python          |
@@ -16,7 +17,7 @@
 | -----    | 0061: Repeated Numbers                      |    1    |  Python          |
 | -----    | 0060: Population                            |    1    |  Python          |
 | -----    | 0059: Dumb Monkey                           |    1    |  Python          |
-| -----    | 0058: Next Date                             |    3    |  Python          |
+| 👍      | 0058: Next Date                             |    3    |  Python          |
 | 👍      | 0057: Consecutive Numbers                   |    1    |  Python          |
 | -----    | 0056: High/Low Number Guessing Game         |    2    |  Python          |
 | 👍      | 0055: Ascending or Descending               |    1    |  Python          |
@@ -34,7 +35,7 @@
 | 👍      | 0043: Linear Search                         |    1    |  Python, Searching  |
 | -----    | 0042: Set Operations                        |    2    |  Python, Sets       |
 | 👍      | 0041: Temperature Conversion                |    0    |  Python, Physics    |
-| -----    | 0040: Calculator                            |    0    |  Python, Arithmetic |
+| 👍      | 0040: Calculator                            |    0    |  Python, Arithmetic |
 | 👍      | 0039: Insertion Sort                        |    3    |  Python, Sorting    |
 | 👍      | 0038: Solar System                          |    1    |  p5.js, Simulation  |
 | -----    | 0037: Number Word                           |    4    |  Python             |
