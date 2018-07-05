@@ -2,7 +2,6 @@
 
 | Status | Problem                                     | Points  |  Concept/s involved |
 | -----    | ----------------------------                | --------|  ------------------ |
-
 | -----    | 0072: Turtle                                |    1    |  p5.js           |
 | -----    | 0071: 1000 digit Fibonacci Number           |    3    |  Python          |
 | -----    | 0070: Lexicographic Permutations            |    3    |  Python          |
